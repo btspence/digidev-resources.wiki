@@ -1,3 +1,1 @@
-![profile-pic](https://www.dropbox.com/home/Digital%20Development?preview=bryan+spence_studio-Edit_levels.jpg)
-
-Welcome to the digidev-resources wiki!
+![Yep, that's my face.](http://i666.photobucket.com/albums/vv24/bspence1/circle%20face_zpsmefqe5hz.png)
