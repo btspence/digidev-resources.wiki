@@ -1,1 +1,0 @@
-![BarnRaise](http://s666.photobucket.com/user/bspence1/media/barnraise%20for%20biz%20card%204_zpsiqiwpnhd.png)
