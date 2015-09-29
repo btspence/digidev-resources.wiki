@@ -1,1 +1,1 @@
-![BarnRaise](http://i666.photobucket.com/albums/vv24/bspence1/barnraise%20logo%20for%20biz%20card_zpsoihcyvko.png)
+![BarnRaise](http://s666.photobucket.com/user/bspence1/media/barnraise%20for%20biz%20card%204_zpsiqiwpnhd.png)
