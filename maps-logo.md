@@ -1,1 +1,1 @@
-![maps logo](https://www.dropbox.com/s/g5v1brgah7q7lq3/Maps.png?dl=0)
+![maps logo](http://www.dropbox.com/s/g5v1brgah7q7lq3/Maps.png?dl=0)
